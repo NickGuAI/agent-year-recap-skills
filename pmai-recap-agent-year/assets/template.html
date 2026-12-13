@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+__VISUALS_CSS__
+__CSS__
+</style>
+</head>
+<body>
+<div class="recap-page">
+<header class="topbar">
+  <div class="rail">
+    <div class="brand"><span class="brand-dot" aria-hidden="true"></span>Pioneering Minds AI</div>
+    <span class="tag">Agent year recap</span>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="rail">
+      <span class="eyebrow">Your year with AI agents</span>
+      <h1 id="title"></h1>
+      <p class="hero-line" id="hero-line"></p>
+      <div class="stickers" id="stickers"></div>
+      <div class="grid g4" id="p-headline" style="margin-top:2.5rem"></div>
+      <div class="info-slot"><div class="coverage info-note card-skip" id="coverage"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Totals</span><h2>The whole year</h2></div></div>
+      <div class="grid g4" id="p-totals"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Token mix</span><h2>Where tokens go</h2></div>
+        <p>Every class the logs report: cache reads and writes, uncached input, visible output and thinking.</p></div>
+      <div id="p-tokens"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Rhythm</span><h2>When you work</h2></div>
+        <p>Round the clock by half-hour, then the year month by month.</p></div>
+      <div class="card" id="p-clock"></div>
+      <div class="card" id="p-months" style="margin-top:1.5rem"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Your time vs theirs</span><h2>Who did the hours</h2></div>
+        <p>Your time beside the agents', as shares of the work.</p></div>
+      <div id="p-time"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Models</span><h2>Your engines</h2></div>
+        <p>Turns and tokens per model, and each quarter's top model.</p></div>
+      <div id="p-models"></div>
+    </div>
+  </section>
+
+  <section data-band="sand">
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Your craft</span><h2>Skills and stamina</h2></div></div>
+      <div id="p-craft"></div>
+    </div>
+  </section>
+
+  <section data-band="sand">
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Agent nesting</span><h2>Agents starting agents</h2></div>
+        <p>How deep delegation went, and how many model turns ran at each level.</p></div>
+      <div id="p-nesting"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Work</span><h2>What you worked on</h2></div></div>
+      <div id="p-projects"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Beyond the terminal</span><h2>Work that left the chat</h2></div>
+        <p>Each source is a plugin; a plugin whose tool is not set up stays off.</p></div>
+      <div id="p-beyond"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Harnesses</span><h2>Your workbenches</h2></div>
+        <p>Share of active time per harness. Each harness is one adapter.</p></div>
+      <div id="p-harnesses"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Personal records</span><h2>Best days</h2></div></div>
+      <div id="p-records"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">You vs the world</span><h2>Where you stand</h2></div>
+        <p>Read from public pages only. Your numbers never leave this file.</p></div>
+      <div id="p-world"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Manners and habits</span><h2>How you treat agents</h2></div></div>
+      <div id="p-manners"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Fun facts</span><h2>By the pound</h2></div></div>
+      <div id="p-fun"></div>
+    </div>
+  </section>
+
+  <section data-band="saffron">
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Year in focus</span><h2>How the year changed</h2></div></div>
+      <div id="p-focus"></div>
+    </div>
+  </section>
+
+  <section data-band="forest">
+    <div class="rail" id="p-archetype"></div>
+  </section>
+
+  <section data-band="tomato">
+    <div class="rail">
+      <div class="section-head"><div><span class="eyebrow">Finale</span><h2 id="poster-title">Your poster</h2></div>
+        <p>Pick what it shows, then copy or download it.</p></div>
+      <div class="studio">
+        <div class="poster-frame">
+          <canvas id="poster" role="img" aria-labelledby="poster-alt"><p id="poster-alt"></p></canvas>
+        </div>
+        <div class="controls">
+          <fieldset><legend>Style</legend>
+            <div class="seg" id="poster-style" role="group" aria-label="Poster style">
+              <button type="button" data-style="editorial" aria-pressed="true">Editorial page</button>
+              <button type="button" data-style="badge" aria-pressed="false">Collector card</button>
+            </div>
+          </fieldset>
+          <fieldset><legend>Hero numbers (up to 4)</legend><div class="checks" id="spot-hero"></div></fieldset>
+          <fieldset><legend>Spotlight cards (up to 3)</legend><div class="checks" id="spot-cards"></div></fieldset>
+          <fieldset><legend>Featured projects (up to 3)</legend><div class="checks" id="spot-projects"></div>
+            <p class="caution" id="spot-note">Folder and repository names: check them before sharing.</p></fieldset>
+          <div class="btn-row">
+            <button class="btn" type="button" id="btn-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy image</button>
+            <button class="btn alt" type="button" id="btn-download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Download PNG</button>
+          </div>
+          <p class="status" id="poster-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer data-band="forest">
+  <div class="rail">
+    <p><strong>Made on this machine from its own agent logs.</strong> Nothing was uploaded.</p>
+    <details class="info"><summary><span class="info-i" aria-hidden="true">i</span><span>About this page</span></summary>
+      <div class="info-body">
+        <div class="info-item"><p>Numbers only: no prompt text, file paths or IDs are in this page. The comparison read public pages only.</p></div>
+        <div class="info-item"><p>__FOOTNOTE__</p></div>
+      </div>
+    </details>
+  </div>
+</footer>
+</div>
+<script id="recap-data" type="application/json">__DATA__</script>
+<script>
+__VISUALS_JS__
+</script>
+<script>
+__JS__
+</script>
+</body>
+</html>

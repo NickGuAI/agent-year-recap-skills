@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw Visuals"
+  short_description: "Draw PMAI Dopamine charts, dials, rivers and share cards into an offline HTML page"
+  default_prompt: "Use $pmai-draw-visuals to draw the page's data as PMAI Dopamine visuals, inline the library into one offline HTML file, and run check_visuals.mjs on it."

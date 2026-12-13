@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Year Recap"
+  short_description: "Turn a year of local AI-agent logs into a PMAI-styled recap page and poster"
+  default_prompt: "Detect this machine's agent harnesses, collect the year's numbers read-only, write the year-in-focus notes from the numbers, render the offline recap page, and run the page, metrics and privacy checks before handing it over."

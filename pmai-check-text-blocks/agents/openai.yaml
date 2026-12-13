@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Text Blocks"
+  short_description: "Find visible text blocks over a word limit on an HTML page"
+  default_prompt: "Use $pmai-check-text-blocks to measure the page's visible text blocks at 1440 and 390 px and list every block over 25 words."

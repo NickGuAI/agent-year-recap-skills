@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scan Privacy"
+  short_description: "Check files for paths, emails, IDs, secrets and private strings before sharing"
+  default_prompt: "Use $pmai-scan-privacy to scan these files for paths, emails, IDs, secret-shaped tokens and the listed private strings, and report clean or the masked findings."
